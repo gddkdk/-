@@ -1,8 +1,8 @@
 """Настройки OKX Options Scalper. API-ключи хранятся здесь, без .env."""
 
 # Вставь данные API-ключа OKX. Не отправляй их никому и не включай Withdraw.
-API_KEY = "ВСТАВЬ_API_KEY"
-API_SECRET = "ВСТАВЬ_API_SECRET"
+API_KEY = "364442a9-b4ce-41b1-a746-28dec9da3e47"
+API_SECRET = "C8B6067E35E28105C4DB913E6022C648"
 API_PASSPHRASE = "ВСТАВЬ_API_PASSPHRASE"
 
 # Telegram: один раз укажи токен бота и числовой Telegram ID администратора.
