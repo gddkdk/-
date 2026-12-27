@@ -3,7 +3,7 @@
 # Вставь данные API-ключа OKX. Не отправляй их никому и не включай Withdraw.
 API_KEY = "364442a9-b4ce-41b1-a746-28dec9da3e47"
 API_SECRET = "C8B6067E35E28105C4DB913E6022C648"
-API_PASSPHRASE = "ВСТАВЬ_API_PASSPHRASE"
+API_PASSPHRASE = "20160789Za."
 
 # Telegram: один раз укажи токен бота и числовой Telegram ID администратора.
 TELEGRAM_BOT_TOKEN = "9277524142:AAEHVKOPmx8emsHo2IukoK125Mc6MbZD_KA"
