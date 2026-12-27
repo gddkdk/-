@@ -18,7 +18,7 @@ BASE_URL = "https://eea.okx.com"
 OPTION_INST_FAMILY = "BTCUSD_UM"
 
 # Режим REAL. Для защиты от случайного запуска реальные заявки изначально заблокированы.
-TRADING_MODE = "REAL"  # REAL или DEMO
+TRADING_MODE = "DEMO"  # REAL или DEMO
 ALLOW_REAL_ORDERS = False
 LIVE_CONFIRMATION = ""  # Для разблокировки впиши: I_UNDERSTAND_REAL_OPTIONS_RISK
 
