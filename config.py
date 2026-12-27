@@ -6,8 +6,8 @@ API_SECRET = "ВСТАВЬ_API_SECRET"
 API_PASSPHRASE = "ВСТАВЬ_API_PASSPHRASE"
 
 # Telegram: один раз укажи токен бота и числовой Telegram ID администратора.
-TELEGRAM_BOT_TOKEN = "ВСТАВЬ_TELEGRAM_BOT_TOKEN"
-TELEGRAM_ADMIN_ID = 0
+TELEGRAM_BOT_TOKEN = "9277524142:AAEHVKOPmx8emsHo2IukoK125Mc6MbZD_KA"
+TELEGRAM_ADMIN_ID = 6716942872
 
 # Домен зависит от РЕГИОНА РЕГИСТРАЦИИ аккаунта OKX.
 # EEA: https://eea.okx.com | Global: https://openapi.okx.com | US: https://us.okx.com
